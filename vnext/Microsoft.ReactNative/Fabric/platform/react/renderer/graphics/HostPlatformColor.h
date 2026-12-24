@@ -73,24 +73,21 @@ inline Color hostPlatformColorFromRGBA(uint8_t r, uint8_t g, uint8_t b, uint8_t 
   return hostPlatformColorFromComponents(colorComponents);
 }
 
+// The channels are in the range [0, 255]. A platform color gets the value that it has in the current theme.
 inline float alphaFromHostPlatformColor(Color color) {
-  float ratio = 255.0f;
-  return static_cast<float>(color.m_color.A) / ratio;
+  return static_cast<float>(color.AsWindowsColor().A);
 }
 
 inline float redFromHostPlatformColor(Color color) {
-  float ratio = 255.0f;
-  return static_cast<float>(color.m_color.R) / ratio;
+  return static_cast<float>(color.AsWindowsColor().R);
 }
 
 inline float greenFromHostPlatformColor(Color color) {
-  float ratio = 255.0f;
-  return static_cast<float>(color.m_color.G) / ratio;
+  return static_cast<float>(color.AsWindowsColor().G);
 }
 
 inline float blueFromHostPlatformColor(Color color) {
-  float ratio = 255.0f;
-  return static_cast<float>(color.m_color.B) / ratio;
+  return static_cast<float>(color.AsWindowsColor().B);
 }
 
 inline ColorComponents colorComponentsFromHostPlatformColor(Color color) {
