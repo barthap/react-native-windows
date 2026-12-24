@@ -7,7 +7,7 @@
     "**/__snapshots__/**",
     "src-win/rntypes/**"
   ],
-  "baseVersion": "0.89.0-nightly-20261102-47a9917ac",
+  "baseVersion": "0.89.1",
   "overrides": [
     {
       "type": "derived",
@@ -19,13 +19,13 @@
       "type": "derived",
       "file": "src-win/index.win32.js",
       "baseFile": "packages/react-native/index.js",
-      "baseHash": "dd6af3ef5d981aa03c396e25459b3ebcc9381c99"
+      "baseHash": "94ba32c827962ac645903cf9e14ffc25eee6e4b1"
     },
     {
       "type": "derived",
       "file": "src-win/index.win32.js.flow",
       "baseFile": "packages/react-native/index.js.flow",
-      "baseHash": "fa16169140b5c858e8366dd567b87913a9e5aa42"
+      "baseHash": "4af3e8c85cf30561f470dfbfb95db021f385cfb5"
     },
     {
       "type": "platform",
@@ -38,6 +38,10 @@
       "baseHash": "6dd8f556e285e894829d3b8640010b337f92650d"
     },
     {
+      "type": "platform",
+      "file": "src-win/Libraries/Components/AccessibilityInfo/__tests__/AccessibilityInfoWin32-test.js"
+    },
+    {
       "type": "derived",
       "file": "src-win/Libraries/Components/AccessibilityInfo/AccessibilityInfo.d.ts",
       "baseFile": "packages/react-native/types_DEPRECATED/Libraries/Components/AccessibilityInfo/AccessibilityInfo.d.ts",
@@ -48,10 +52,6 @@
       "file": "src-win/Libraries/Components/AccessibilityInfo/AccessibilityInfo.win32.js",
       "baseFile": "packages/react-native/Libraries/Components/AccessibilityInfo/AccessibilityInfo.js",
       "baseHash": "5ca2e219d1870e10afb377da5686e2b30a8b7006"
-    },
-    {
-      "type": "platform",
-      "file": "src-win/Libraries/Components/AccessibilityInfo/__tests__/AccessibilityInfoWin32-test.js"
     },
     {
       "type": "copy",
@@ -300,7 +300,7 @@
       "type": "patch",
       "file": "src-win/Libraries/LogBox/UI/LogBoxInspectorHeader.win32.js",
       "baseFile": "packages/react-native/Libraries/LogBox/UI/LogBoxInspectorHeader.js",
-      "baseHash": "ffb9ae6a81577f35df0a7dda0546d00d7799c95e",
+      "baseHash": "09b9ba217a33340124e6c283aaa7031f72f2c365",
       "issue": 7952
     },
     {
@@ -420,6 +420,10 @@
       "file": "src-win/Libraries/StyleSheet/PlatformColorValueTypesWin32.js"
     },
     {
+      "type": "platform",
+      "file": "src-win/Libraries/Text/__tests__/TextNativeComponentWin32-test.js"
+    },
+    {
       "type": "derived",
       "file": "src-win/Libraries/Text/Text.d.ts",
       "baseFile": "packages/react-native/types_DEPRECATED/Libraries/Text/Text.d.ts",
@@ -437,10 +441,6 @@
       "baseFile": "packages/react-native/Libraries/Text/TextNativeComponent.js",
       "baseHash": "7e8ca05b661bcbe9f4178fbc52e81d5be8a2e6ed",
       "issue": 7074
-    },
-    {
-      "type": "platform",
-      "file": "src-win/Libraries/Text/__tests__/TextNativeComponentWin32-test.js"
     },
     {
       "type": "derived",

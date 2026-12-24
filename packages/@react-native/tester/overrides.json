@@ -1,5 +1,5 @@
 {
-  "baseVersion": "0.89.0-nightly-20261102-47a9917ac",
+  "baseVersion": "0.89.1",
   "overrides": [
     {
       "type": "copy",
@@ -194,7 +194,7 @@
       "type": "copy",
       "directory": "js/examples/Experimental",
       "baseDirectory": "packages/rn-tester/js/examples/Experimental",
-      "baseHash": "a54b769aa59770a10b1f76f5b5c2173f6bd22fb8",
+      "baseHash": "b85020724879bb96d68ca4e4990d77d451750578",
       "issue": 4054
     },
     {
@@ -474,7 +474,7 @@
       "type": "copy",
       "directory": "js/examples/LinearGradient",
       "baseDirectory": "packages/rn-tester/js/examples/LinearGradient/",
-      "baseHash": "64538a89f3a5e57f1e7f8e801e83be28d1cc16e2",
+      "baseHash": "21c34461541df483d52a1b0a9d1d662aab9620b0",
       "issue": 4054
     },
     {
@@ -648,7 +648,7 @@
       "type": "copy",
       "directory": "js/examples/ScrollView",
       "baseDirectory": "packages/rn-tester/js/examples/ScrollView",
-      "baseHash": "3092a4a661d33c1e489869d04a3c585931488245",
+      "baseHash": "50505ead1072822e46198a43182af1135ce70720",
       "issue": 4054
     },
     {
@@ -683,7 +683,7 @@
       "type": "copy",
       "directory": "js/examples/StatusBar",
       "baseDirectory": "packages/rn-tester/js/examples/StatusBar",
-      "baseHash": "728c1c04ee221c9c2f7a32ab1f8f645e03b53d4b",
+      "baseHash": "c7b3a4fe1e9febb2b4ccc33994d1f2328f134bcf",
       "issue": 4054
     },
     {
@@ -704,7 +704,7 @@
       "type": "copy",
       "directory": "js/examples/Text",
       "baseDirectory": "packages/rn-tester/js/examples/Text",
-      "baseHash": "aee1e01ae869f4421db09be64b38b07b50789a71",
+      "baseHash": "788a93af577f0b24fcebcdcae96c4f0ca2ea01de",
       "issue": 4054
     },
     {
@@ -941,7 +941,7 @@
       "type": "patch",
       "file": "package.json",
       "baseFile": "packages/rn-tester/package.json",
-      "baseHash": "1ea91cc23b1c693849e57331bfbf1d7a1674da9c",
+      "baseHash": "e69ccc66d8f78c4ea47243656f1d913e28b5afda",
       "issue": 13228
     },
     {

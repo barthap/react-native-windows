@@ -5,7 +5,7 @@
   "excludePatterns": [
     "src/js/examples-win/**"
   ],
-  "baseVersion": "0.89.0-nightly-20261102-47a9917ac",
+  "baseVersion": "0.89.1",
   "overrides": [
     {
       "type": "copy",
@@ -111,7 +111,7 @@
       "type": "derived",
       "file": "src/js/examples/Text/TextExample.windows.js",
       "baseFile": "packages/rn-tester/js/examples/Text/TextExample.android.js",
-      "baseHash": "64de0a3eac1601500f8f8baa3512d8e220a77b13"
+      "baseHash": "b346503c76f7f1ae47ed4179cd76d56419c7a5ef"
     },
     {
       "type": "patch",

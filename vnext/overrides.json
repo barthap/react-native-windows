@@ -8,7 +8,7 @@
     "**/__snapshots__/**",
     "src-win/rntypes/**"
   ],
-  "baseVersion": "0.89.0-nightly-20261102-47a9917ac",
+  "baseVersion": "0.89.1",
   "overrides": [
     {
       "type": "derived",
@@ -60,6 +60,10 @@
     },
     {
       "type": "platform",
+      "file": "ReactCopies/IntegrationTests/blue_square.png"
+    },
+    {
+      "type": "platform",
       "file": "ReactCopies/IntegrationTests/GlobalEvalWithSourceUrlTest.js"
     },
     {
@@ -80,6 +84,10 @@
     },
     {
       "type": "platform",
+      "file": "ReactCopies/IntegrationTests/launchWebSocketServer.sh"
+    },
+    {
+      "type": "platform",
       "file": "ReactCopies/IntegrationTests/LayoutEventsTest.js"
     },
     {
@@ -89,6 +97,10 @@
     {
       "type": "platform",
       "file": "ReactCopies/IntegrationTests/PromiseTest.js"
+    },
+    {
+      "type": "platform",
+      "file": "ReactCopies/IntegrationTests/red_square.png"
     },
     {
       "type": "platform",
@@ -108,35 +120,23 @@
     },
     {
       "type": "platform",
-      "file": "ReactCopies/IntegrationTests/WebSocketTest.js"
-    },
-    {
-      "type": "platform",
-      "file": "ReactCopies/IntegrationTests/blue_square.png"
-    },
-    {
-      "type": "platform",
-      "file": "ReactCopies/IntegrationTests/launchWebSocketServer.sh"
-    },
-    {
-      "type": "platform",
-      "file": "ReactCopies/IntegrationTests/red_square.png"
-    },
-    {
-      "type": "platform",
       "file": "ReactCopies/IntegrationTests/websocket_integration_test_server.js"
+    },
+    {
+      "type": "platform",
+      "file": "ReactCopies/IntegrationTests/WebSocketTest.js"
     },
     {
       "type": "derived",
       "file": "src-win/index.windows.js",
       "baseFile": "packages/react-native/index.js",
-      "baseHash": "dd6af3ef5d981aa03c396e25459b3ebcc9381c99"
+      "baseHash": "94ba32c827962ac645903cf9e14ffc25eee6e4b1"
     },
     {
       "type": "derived",
       "file": "src-win/index.windows.js.flow",
       "baseFile": "packages/react-native/index.js.flow",
-      "baseHash": "fa16169140b5c858e8366dd567b87913a9e5aa42"
+      "baseHash": "4af3e8c85cf30561f470dfbfb95db021f385cfb5"
     },
     {
       "type": "platform",
@@ -201,15 +201,15 @@
       "file": "src-win/Libraries/AppTheme/NativeAppTheme.js"
     },
     {
+      "type": "platform",
+      "file": "src-win/Libraries/Components/AccessibilityInfo/__tests__/AccessibilityInfoWindows-test.js"
+    },
+    {
       "type": "patch",
       "file": "src-win/Libraries/Components/AccessibilityInfo/AccessibilityInfo.windows.js",
       "baseFile": "packages/react-native/Libraries/Components/AccessibilityInfo/AccessibilityInfo.js",
       "baseHash": "5ca2e219d1870e10afb377da5686e2b30a8b7006",
       "issue": 4578
-    },
-    {
-      "type": "platform",
-      "file": "src-win/Libraries/Components/AccessibilityInfo/__tests__/AccessibilityInfoWindows-test.js"
     },
     {
       "type": "copy",
@@ -297,13 +297,13 @@
       "type": "derived",
       "file": "src-win/Libraries/Components/ScrollView/ScrollView.windows.js",
       "baseFile": "packages/react-native/Libraries/Components/ScrollView/ScrollView.js",
-      "baseHash": "04189cb2950cd12adc2ab87710bf43f3df18ebdf"
+      "baseHash": "942db109b877de9e0e5a72d7ad4b080b8c66eda7"
     },
     {
       "type": "derived",
       "file": "src-win/Libraries/Components/ScrollView/ScrollViewNativeComponent.windows.js",
       "baseFile": "packages/react-native/Libraries/Components/ScrollView/ScrollViewNativeComponent.js",
-      "baseHash": "03c80ab274d3522bf5ef5358bfe7e88a0d303b79"
+      "baseHash": "2012f7db110a78c8556443428c3bbee2e6d09d95"
     },
     {
       "type": "derived",
@@ -436,7 +436,7 @@
       "type": "derived",
       "file": "src-win/Libraries/LogBox/UI/LogBoxInspectorHeader.windows.js",
       "baseFile": "packages/react-native/Libraries/LogBox/UI/LogBoxInspectorHeader.js",
-      "baseHash": "ffb9ae6a81577f35df0a7dda0546d00d7799c95e"
+      "baseHash": "09b9ba217a33340124e6c283aaa7031f72f2c365"
     },
     {
       "type": "copy",
