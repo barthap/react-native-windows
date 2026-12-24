@@ -438,6 +438,8 @@ TextMeasurement TextLayoutManager::measure(
 
     return measurement;
   });
+
+  measurement.size = layoutConstraints.clamp(measurement.size);
   return measurement;
 }
 
