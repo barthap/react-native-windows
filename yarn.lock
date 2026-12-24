@@ -4877,7 +4877,7 @@ __metadata:
 
 "@react-native/virtualized-lists@file:../tarballs/react-native-virtualized-lists-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "@react-native/virtualized-lists@file:../tarballs/react-native-virtualized-lists-0.89.1.tgz#../tarballs/react-native-virtualized-lists-0.89.1.tgz::hash=af609c&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "@react-native/virtualized-lists@file:../tarballs/react-native-virtualized-lists-0.89.1.tgz#../tarballs/react-native-virtualized-lists-0.89.1.tgz::hash=7b7685&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     invariant: "npm:^2.2.4"
     nullthrows: "npm:^1.1.1"
@@ -4888,7 +4888,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/d8c95cb8d773ef19a39008000399201a6eab797b11d8b3f89036e2092ce6fda0ce31ba4f8d99f242f6c8472d95cdeb91454f2f132392af98333798c3c3de8a7a
+  checksum: 10c0/319b4caf4e6a7166890a410a8486854588abfce0ac75691bf8e22609dc0d2b70fb1f6af26e92ffa343d152748fcac57d9705d178de9300b8f50cdcaf03117415
   languageName: node
   linkType: hard
 
@@ -16883,7 +16883,7 @@ __metadata:
 
 "react-native@file:../tarballs/react-native-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "react-native@file:../tarballs/react-native-0.89.1.tgz#../tarballs/react-native-0.89.1.tgz::hash=2ff441&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "react-native@file:../tarballs/react-native-0.89.1.tgz#../tarballs/react-native-0.89.1.tgz::hash=069b4b&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     "@react-native/asset-utils": "npm:0.89.1"
     "@react-native/codegen": "npm:0.89.1"
@@ -16924,7 +16924,7 @@ __metadata:
       optional: true
   bin:
     react-native: cli.js
-  checksum: 10c0/465d1dc49e4cf9d27fa7a2801794c02a2880c635f9af7be4316b72028d9a5ae4f141994ff5a0c67924a747b945ca3d900e34524f758fd1b6cd0ce4436540ba32
+  checksum: 10c0/cdef2b87b3ca2fc6b2fa289d200ad91c8055aa144c9b494a4e5fc897f9062f38c5b9a572ea247a89000d1ffc8910b36179d576556830871d0751024a01a7e539
   languageName: node
   linkType: hard
 
