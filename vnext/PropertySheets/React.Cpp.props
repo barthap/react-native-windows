@@ -146,7 +146,7 @@
         - JSI comes from node-api-jsi. react-native supplies only the JSI headers that node-api-jsi does not have.
         - "hostplatform" binds the host points of react-native (see docs/CONTRACT.md there) to the Windows types.
         - "Fabric\platform" has the Windows types. For the other host points Windows uses the portable types, which are
-          in the "platform\cxx" folders of react-native.
+          in the "portable" folders of react-native.
       -->
       <AdditionalIncludeDirectories>
         $(ExternalDir)folly;
@@ -165,14 +165,14 @@
         $(ReactNativeDir)\ReactCommon\runtimeexecutor;
         $(ReactNativeWindowsDir)hostplatform;
         $(ReactNativeWindowsDir)Microsoft.ReactNative\Fabric\platform;
-        $(ReactNativeDir)\ReactCommon\react\renderer\graphics\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\react\renderer\components\view\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\react\renderer\imagemanager\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\react\renderer\components\text\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\react\renderer\textlayoutmanager\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\react\utils\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\react\renderer\components\scrollview\platform\cxx;
-        $(ReactNativeDir)\ReactCommon\runtimeexecutor\platform\cxx;
+        $(ReactNativeDir)\ReactCommon\react\renderer\graphics\portable;
+        $(ReactNativeDir)\ReactCommon\react\renderer\components\view\portable;
+        $(ReactNativeDir)\ReactCommon\react\renderer\imagemanager\portable;
+        $(ReactNativeDir)\ReactCommon\react\renderer\components\text\portable;
+        $(ReactNativeDir)\ReactCommon\react\renderer\textlayoutmanager\portable;
+        $(ReactNativeDir)\ReactCommon\react\utils\portable;
+        $(ReactNativeDir)\ReactCommon\react\renderer\components\scrollview\portable;
+        $(ReactNativeDir)\ReactCommon\runtimeexecutor\portable;
         $(ReactNativeWindowsDir)include;
         %(AdditionalIncludeDirectories);
       </AdditionalIncludeDirectories>
