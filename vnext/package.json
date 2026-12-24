@@ -161,6 +161,7 @@
     "/react-private-interface.js",
     "/rn-get-polyfills.js",
     "/setup-env.js",
+    "/asset-registry.js",
     "/unstable-internals-do-not-use.js",
     "!packages*.lock.json"
   ],
