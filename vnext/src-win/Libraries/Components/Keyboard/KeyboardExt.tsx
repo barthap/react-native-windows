@@ -20,7 +20,9 @@ export const supportKeyboard = <P extends Record<string, any>>(
 
   // children is used to avoid error: Property 'children' does not exist on type 'IntrinsicAttributes & ViewProps &
   // IKeyboardProps & RefAttributes<any>
-  type PropsWithoutForwardedRef = P & React.PropsWithChildren<IKeyboardProps>;
+  // The View props of react-native have keyboard props with the same names, but with the key event type of macOS
+  type PropsWithoutForwardedRef = Omit<P, keyof IKeyboardProps> &
+    React.PropsWithChildren<IKeyboardProps>;
   type PropsWithForwardedRef = React.PropsWithoutRef<PropsWithoutForwardedRef> &
     IForwardRefProps;
 
@@ -38,7 +40,11 @@ export const supportKeyboard = <P extends Record<string, any>>(
       props: React.PropsWithoutRef<PropsWithoutForwardedRef>,
       ref: React.Ref<any>,
     ) => {
-      return <SupportKeyboard {...props} forwardedRef={ref} />;
+      const allProps = {
+        ...props,
+        forwardedRef: ref,
+      } as unknown as PropsWithForwardedRef & React.Attributes;
+      return <SupportKeyboard {...allProps} />;
     },
   );
 };
