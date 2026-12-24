@@ -475,6 +475,92 @@
     <CLCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\mutation\MutationObserver.cpp" />
     <CLCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\mutation\MutationObserverManager.cpp" />
     <CLCompile Include="$(ReactNativeDir)\ReactCommon\react\nativemodule\intersectionobserver\NativeIntersectionObserver.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\nativemodule\resizeobserver\NativeResizeObserver.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\resize\ResizeObserver.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\resize\ResizeObserverManager.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\nativemodule\viewtransition\NativeViewTransition.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\components\scrollview\ScrollContentViewProps.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\components\scrollview\ScrollContentViewShadowNode.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\AnimatedModule.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\MergedValueDispatcher.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\NativeAnimatedNodesManager.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\NativeAnimatedNodesManagerProvider.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\drivers\AnimationDriver.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedAnimationDriver.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\drivers\DecayAnimationDriver.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedDecayAnimationDriver.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\drivers\FrameAnimationDriver.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedFrameAnimationDriver.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\drivers\SpringAnimationDriver.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedSpringAnimationDriver.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\event_drivers\EventAnimationDriver.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedEventAnimationDriver.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\internal\AnimatedMountingOverrideDelegate.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\AdditionAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedAdditionAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\AnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\ColorAnimatedNode.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\DiffClampAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedDiffClampAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\DivisionAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedDivisionAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\InterpolationAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedInterpolationAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\ModulusAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedModulusAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\MultiplicationAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedMultiplicationAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\ObjectAnimatedNode.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\PropsAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedPropsAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\RoundAnimatedNode.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\StyleAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedStyleAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\SubtractionAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedSubtractionAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\TrackingAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedTrackingAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\TransformAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedTransformAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\animated\nodes\ValueAnimatedNode.cpp">
+      <!-- Windows has a file with the same name -->
+      <ObjectFileName>$(IntDir)\reactAnimatedValueAnimatedNode.obj</ObjectFileName>
+    </ClCompile>
     <CLCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\intersection\IntersectionObserver.cpp" DisableSpecificWarnings="4996;%(DisableSpecificWarnings)" />
     <CLCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\intersection\IntersectionObserverManager.cpp" DisableSpecificWarnings="4996;%(DisableSpecificWarnings)" />
     <CLCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\observers\intersection\IntersectionObserverState.cpp" DisableSpecificWarnings="4996;%(DisableSpecificWarnings)" />
@@ -590,6 +676,7 @@
     <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\uimanager\consistency\LazyShadowTreeRevisionConsistencyManager.cpp" />
     <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\uimanager\UIManager.cpp" />
     <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\uimanager\LayoutEventEmitter.cpp" />
+    <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\uimanager\UIManagerUpdateShadowTree.cpp" />
     <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\uimanager\UIManagerBinding.cpp" DisableSpecificWarnings="4389;4715;%(DisableSpecificWarnings)" />
     <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\renderer\uimanager\AppRegistryBinding.cpp" />
     <ClCompile Include="$(ReactNativeDir)\ReactCommon\react\runtime\BufferedRuntimeExecutor.cpp" />
