@@ -26,6 +26,9 @@ struct DevSettings {
   REACT_METHOD(openDebugger) void openDebugger() noexcept;
   REACT_METHOD(setIsShakeToShowDevMenuEnabled) void setIsShakeToShowDevMenuEnabled(bool enabled) noexcept;
 
+  REACT_METHOD(setIsSecondaryClickToShowDevMenuEnabled)
+  void setIsSecondaryClickToShowDevMenuEnabled(bool enabled) noexcept;
+
   REACT_METHOD(addListener)
   static void addListener(std::string eventName) noexcept;
   REACT_METHOD(removeListeners)

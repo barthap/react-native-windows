@@ -58,6 +58,10 @@ void DevSettings::setIsShakeToShowDevMenuEnabled(bool enabled) noexcept {
   assert(false);
 }
 
+void DevSettings::setIsSecondaryClickToShowDevMenuEnabled(bool /*enabled*/) noexcept {
+  // macOS only
+}
+
 /*static*/ void DevSettings::addListener(std::string eventName) noexcept {
   // noop
 }
