@@ -39,6 +39,27 @@ void trace_end_section(uint64_t id, uint64_t tag, const std::string &profile_nam
 
 void fbsystrace_end_async_flow(uint64_t tag, const char *name, int callId);
 
+// react-native uses these functions for the marks and measures of the Performance API. The ETW provider does not record
+// them, so `fbsystrace_is_tracing` returns false.
+inline bool fbsystrace_is_tracing(uint64_t /*tag*/) {
+  return false;
+}
+inline void fbsystrace_begin_async_section_with_timedelta(
+    uint64_t /*tag*/,
+    const char * /*name*/,
+    int /*cookie*/,
+    int64_t /*deltaNanos*/) {}
+inline void fbsystrace_end_async_section_with_timedelta(
+    uint64_t /*tag*/,
+    const char * /*name*/,
+    int /*cookie*/,
+    int64_t /*deltaNanos*/) {}
+inline void fbsystrace_instant_for_track_with_timedelta(
+    uint64_t /*tag*/,
+    const char * /*trackName*/,
+    const char * /*name*/,
+    int64_t /*deltaNanos*/) {}
+
 namespace fbsystrace {
 
 class FbSystraceSection {

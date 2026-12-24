@@ -24,6 +24,12 @@ struct Color {
     return ResolvePlatformColor(m_platformColor);
   }
 
+  // ARGB. A platform color gets the value that it has in the current theme.
+  explicit operator int32_t() const {
+    const auto color = AsWindowsColor();
+    return static_cast<int32_t>((color.A << 24) | (color.R << 16) | (color.G << 8) | color.B);
+  }
+
   COLORREF AsColorRefNoAlpha() const {
     return RGB(m_color.R, m_color.G, m_color.B);
   }

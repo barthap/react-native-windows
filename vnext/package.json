@@ -10,6 +10,12 @@
   "description": "React Native for Windows",
   "main": "./index.windows.js",
   "types": "types",
+  "reactNative": {
+    "platform": {
+      "name": "windows",
+      "hostPlatform": "./hostplatform"
+    }
+  },
   "scripts": {
     "build": "rnw-scripts build",
     "clean": "rnw-scripts clean",
@@ -121,6 +127,7 @@
     "/external",
     "/Folly",
     "/generate.js",
+    "/hostplatform",
     "/include",
     "/jest",
     "/JSI",

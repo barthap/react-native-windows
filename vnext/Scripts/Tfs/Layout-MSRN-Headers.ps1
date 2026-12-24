@@ -6,7 +6,6 @@ param(
 	[string] $TargetRoot = "$SourceRoot\vnext\target",
 	[System.IO.DirectoryInfo] $ReactWindowsRoot = "$SourceRoot\vnext",
 	[System.IO.DirectoryInfo] $ReactNativeRoot = "$SourceRoot\node_modules\react-native",
-	[System.IO.DirectoryInfo] $ReactCommonOverrideRoot = "$ReactWindowsRoot\ReactCommon\TEMP_UntilReactCommonUpdate",
 	[string[]] $Extensions = ('h', 'hpp'),
 
 	# Just setup the local MS.RN.Cxx folder with files that should be there.
@@ -16,7 +15,6 @@ param(
 Write-Host "Source root: [$SourceRoot]"
 Write-Host "Destination root: [$TargetRoot]"
 Write-Host "React Native root: [$ReactNativeRoot]"
-Write-Host "ReactCommon Override root: [$ReactCommonOverrideRoot]"
 Write-Host "GenerateLocalCxx: [$GenerateLocalCxx]"
 
 [xml]$props = gc $PSScriptRoot\..\..\Directory.Build.props
@@ -61,9 +59,6 @@ if (!($GenerateLocalCxx)) {
 if (!($GenerateLocalCxx)) {
 	Copy-Item -Force -Recurse -Path $ReactWindowsRoot\codegen -Destination $TargetRoot\inc
 }
-
-# Overwrite temporary ReactCommon files (since this script can runs on a different machine than where ReactCommon was built)
-Copy-Item -Force -Recurse -Path $ReactCommonOverrideRoot\* -Destination $ReactNativeRoot\ReactCommon\
 
 # Microsoft.ReactNative.CXX project JSI files
 Copy-Item -Force -Path $NodeApiJsiRoot\jsi\jsi\decorator.h -Destination $MSRNCxxTargetRoot\jsi\
