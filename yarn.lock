@@ -4875,9 +4875,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@react-native/virtualized-lists@file:../tarballs/react-native-virtualized-lists-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
+"@react-native/virtualized-lists@file:../tarballs-layout/react-native-virtualized-lists-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "@react-native/virtualized-lists@file:../tarballs/react-native-virtualized-lists-0.89.1.tgz#../tarballs/react-native-virtualized-lists-0.89.1.tgz::hash=7b7685&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "@react-native/virtualized-lists@file:../tarballs-layout/react-native-virtualized-lists-0.89.1.tgz#../tarballs-layout/react-native-virtualized-lists-0.89.1.tgz::hash=7b7685&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     invariant: "npm:^2.2.4"
     nullthrows: "npm:^1.1.1"
@@ -4892,17 +4892,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rn-agnostic/android@file:../tarballs/rn-agnostic-android-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
+"@rn-agnostic/android@file:../tarballs-layout/rn-agnostic-android-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "@rn-agnostic/android@file:../tarballs/rn-agnostic-android-0.89.1.tgz#../tarballs/rn-agnostic-android-0.89.1.tgz::hash=255ede&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
-  checksum: 10c0/5830bf4007890ea1df58b82ea6196ed88a6fe6f634859cef59a7d317abf8b55dcd47febf561d4043f3b8b6f4a302c4443e0d7b7bb0f4b4d7904a688ea3b0cfb8
+  resolution: "@rn-agnostic/android@file:../tarballs-layout/rn-agnostic-android-0.89.1.tgz#../tarballs-layout/rn-agnostic-android-0.89.1.tgz::hash=fe770d&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  checksum: 10c0/c6f966e3b0ca78994306b2d4e560fdc2a6763c9b2f0093d8998cf0b1181f82ee28775649895682280aa43c46ef4f3087032ed7793a79a846f772aee6cff1ede2
   languageName: node
   linkType: hard
 
-"@rn-agnostic/ios@file:../tarballs/rn-agnostic-ios-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
+"@rn-agnostic/ios@file:../tarballs-layout/rn-agnostic-ios-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "@rn-agnostic/ios@file:../tarballs/rn-agnostic-ios-0.89.1.tgz#../tarballs/rn-agnostic-ios-0.89.1.tgz::hash=6d3abf&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
-  checksum: 10c0/438a03f502ed2acb9b17298894744a77e6b73be56838c9d23f507457c5ecd94b0e67f6bd3b7165c39fbc44e8d651eda05d66e7054b5a3e28bea23e24ed46966f
+  resolution: "@rn-agnostic/ios@file:../tarballs-layout/rn-agnostic-ios-0.89.1.tgz#../tarballs-layout/rn-agnostic-ios-0.89.1.tgz::hash=997439&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  checksum: 10c0/e80d7247d5e08437e30e6d4e814f0096f03e57bed6733f297a6b740de74edb78ea30d6e0a780f66ade09b3afd9001d94fe79a3c3c349ad9a509641500deb6c4d
   languageName: node
   linkType: hard
 
@@ -16881,9 +16881,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"react-native@file:../tarballs/react-native-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
+"react-native@file:../tarballs-layout/react-native-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "react-native@file:../tarballs/react-native-0.89.1.tgz#../tarballs/react-native-0.89.1.tgz::hash=069b4b&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "react-native@file:../tarballs-layout/react-native-0.89.1.tgz#../tarballs-layout/react-native-0.89.1.tgz::hash=3bc630&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     "@react-native/asset-utils": "npm:0.89.1"
     "@react-native/codegen": "npm:0.89.1"
@@ -16924,7 +16924,7 @@ __metadata:
       optional: true
   bin:
     react-native: cli.js
-  checksum: 10c0/cdef2b87b3ca2fc6b2fa289d200ad91c8055aa144c9b494a4e5fc897f9062f38c5b9a572ea247a89000d1ffc8910b36179d576556830871d0751024a01a7e539
+  checksum: 10c0/34cef152c91ea7571a1f418b354833a80c49cf98966b4b17f9eeb2b5bc3416410d66dea24027e7d1a79749bbd638377bfcb261bab56f4373946732445a56a773
   languageName: node
   linkType: hard
 
