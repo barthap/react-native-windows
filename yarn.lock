@@ -4894,19 +4894,23 @@ __metadata:
 
 "@rn-agnostic/android@file:../tarballs-js/rn-agnostic-android-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "@rn-agnostic/android@file:../tarballs-js/rn-agnostic-android-0.89.1.tgz#../tarballs-js/rn-agnostic-android-0.89.1.tgz::hash=c4a676&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "@rn-agnostic/android@file:../tarballs-js/rn-agnostic-android-0.89.1.tgz#../tarballs-js/rn-agnostic-android-0.89.1.tgz::hash=d3c7c7&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     nullthrows: "npm:^1.1.1"
-  checksum: 10c0/3c461c62db30ebbe2eb005e40e3d18af3126259c9bec9cc12aad6995bc7346987fe2d06a27545dc422f20e7234b1f46c1497ea62885831f9b25dc2a5ed9b92d4
+  peerDependencies:
+    react: ^19.3.0
+  checksum: 10c0/85964ee027ea4a063ae642b29fea3d562add139832e0536d62fac3e2207274cc07450b7ff51893a9a7df6a29a250b2f67d5d92354bc4ee6e3cddad119df9adbe
   languageName: node
   linkType: hard
 
 "@rn-agnostic/ios@file:../tarballs-js/rn-agnostic-ios-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "@rn-agnostic/ios@file:../tarballs-js/rn-agnostic-ios-0.89.1.tgz#../tarballs-js/rn-agnostic-ios-0.89.1.tgz::hash=2e49fd&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "@rn-agnostic/ios@file:../tarballs-js/rn-agnostic-ios-0.89.1.tgz#../tarballs-js/rn-agnostic-ios-0.89.1.tgz::hash=5d8e04&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     invariant: "npm:^2.2.4"
-  checksum: 10c0/802a29b30ae6ed9025261ffcb48e258162b7f68aa4c66958925edd6f012b361b56bdeb516231b9adec5638856ae4c92bbfab768336542e0d8823338a6a7671d9
+  peerDependencies:
+    react: ^19.3.0
+  checksum: 10c0/0a09f4c6716c6b95b23ae9463d38d64a4ce110814e110bdcb154e903c0ef74b2a336261d2192a87bf111ce5bfc716392dcf5f2d740e198bebd7b01110a39404f
   languageName: node
   linkType: hard
 
@@ -16887,7 +16891,7 @@ __metadata:
 
 "react-native@file:../tarballs-js/react-native-0.89.1.tgz::locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A.":
   version: 0.89.1
-  resolution: "react-native@file:../tarballs-js/react-native-0.89.1.tgz#../tarballs-js/react-native-0.89.1.tgz::hash=2731c8&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
+  resolution: "react-native@file:../tarballs-js/react-native-0.89.1.tgz#../tarballs-js/react-native-0.89.1.tgz::hash=37102c&locator=%40rnw-scripts%2Freact-native-windows-repo%40workspace%3A."
   dependencies:
     "@react-native/asset-utils": "npm:0.89.1"
     "@react-native/codegen": "npm:0.89.1"
@@ -16928,7 +16932,7 @@ __metadata:
       optional: true
   bin:
     react-native: cli.js
-  checksum: 10c0/c4c29432eb1aa48d8ee80a99e6515e67ec69d57d3c8e6454e7b1eea315fe13fc70fde7955fe638afa9899a63ad4375b8e51570d172788a8820e812b56a4a7b15
+  checksum: 10c0/00b37dcca756637bfd67c4ce5ee02b15b01d2a8a23114cfa34bdd5a6e426272cc6a02f747a7c08116aebc5eb88d26cb4c10a22140e9bcf4fd80bf0cd8215fd2b
   languageName: node
   linkType: hard
 
