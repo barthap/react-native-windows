@@ -81,7 +81,10 @@ function makeMetroConfig(customConfig = {}) {
   });
 
   return withHostPlatforms(mergedConfig, {
-    platforms: {windows: 'react-native-windows'},
+    platforms: {
+      win32: '@office-iss/react-native-win32',
+      windows: 'react-native-windows',
+    },
   });
 }
 
