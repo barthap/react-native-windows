@@ -13,7 +13,9 @@
   "reactNative": {
     "platform": {
       "name": "windows",
-      "hostPlatform": "./hostplatform"
+      "hostPlatform": "./hostplatform",
+      "js": "./js",
+      "core": "."
     }
   },
   "scripts": {
@@ -130,6 +132,7 @@
     "/hostplatform",
     "/include",
     "/jest",
+    "/js",
     "/JSI",
     "/Libraries",
     "/src",

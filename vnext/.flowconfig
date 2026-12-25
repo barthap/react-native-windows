@@ -143,6 +143,7 @@ module.file_ext=.windows.js
 
 munge_underscores=true
 
+module.name_mapper='^@rn-agnostic/hostplatform/\(.*\)$' -> '<PROJECT_ROOT>/js/\1'
 module.name_mapper='^react-native$' -> '<PROJECT_ROOT>/index.windows.js'
 module.name_mapper='^react-native-windows$' -> '<PROJECT_ROOT>/index.windows.js'
 module.name_mapper='^react-native/react-private-interface$' -> '<PROJECT_ROOT>/src/react-private-interface.js'
