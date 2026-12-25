@@ -1,4 +1,5 @@
 const {getDefaultConfig, mergeConfig} = require('@react-native/metro-config');
+const {withHostPlatforms} = require('react-native/scripts/host-platform/metro');
 
 const fs = require('fs');
 const path = require('node:path');
@@ -34,21 +35,6 @@ const config = {
   watchFolders: [rnwPath, rnwRootNodeModules, rnwPackages],
   // devMode]{{/devMode}}
   resolver: {
-    resolveRequest: (context, moduleName, platform) => {
-      if (
-        moduleName ===
-        '../../src/private/devsupport/rndevtools/ReactDevToolsSettingsManager'
-      ) {
-        return {
-          type: 'sourceFile',
-          filePath: path.join(
-            rnwPath,
-            'src/private/devsupport/rndevtools/ReactDevToolsSettingsManager.windows.js',
-          ),
-        };
-      }
-      return context.resolveRequest(context, moduleName, platform);
-    },
     blockList: [
       // This stops "npx @react-native-community/cli run-windows" from causing the metro server to crash if its already running
       new RegExp(
@@ -66,7 +52,6 @@ const config = {
     // devMode]{{/devMode}}
   },
   transformer: {
-    assetRegistryPath: require.resolve('react-native/asset-registry'),
     getTransformOptions: async () => ({
       transform: {
         experimentalImportSupport: false,
@@ -76,4 +61,7 @@ const config = {
   },
 };
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+module.exports = withHostPlatforms(
+  mergeConfig(getDefaultConfig(__dirname), config),
+  {platforms: {windows: 'react-native-windows'}},
+);

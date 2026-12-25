@@ -1,4 +1,5 @@
 const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
+const { withHostPlatforms } = require('react-native/scripts/host-platform/metro');
 const fs = require('fs');
 const path = require('node:path');
 // escape-string-regexp v5 is ESM-only: require() gives a namespace, not a fn.
@@ -33,6 +34,9 @@ const rnwRootNodeModules = path.resolve(rnwPath, '..', 'node_modules');
 const rnwPackages = path.resolve(rnwPath, '..', 'packages');
 // devMode]{{/devMode}}
 
+// The default resolver finds react-native-windows for imports of react-native.
+const defaultConfig = getDefaultConfig(__dirname);
+
 /**
  * Metro configuration
  * https://facebook.github.io/metro/docs/configuration
@@ -56,19 +60,11 @@ const config = {
       if (moduleName === pack.name) {
         return { type: 'sourceFile', filePath: path.resolve(root, librarySource) };
       }
-      if (
-        moduleName ===
-        '../../src/private/devsupport/rndevtools/ReactDevToolsSettingsManager'
-      ) {
-        return {
-          type: 'sourceFile',
-          filePath: path.join(
-            rnwPath,
-            'src/private/devsupport/rndevtools/ReactDevToolsSettingsManager.windows.js',
-          ),
-        };
-      }
-      return context.resolveRequest(context, moduleName, platform);
+      return (defaultConfig.resolver.resolveRequest ?? context.resolveRequest)(
+        context,
+        moduleName,
+        platform,
+      );
     },
     blocklist: 
       modules.map(
@@ -90,15 +86,12 @@ const config = {
       return acc;
     },
     {
-      //{{#devMode}} [devMode
       'react-native-windows': rnwPath,
-      // devMode]{{/devMode}}
     }
     ),
   },
 
   transformer: {
-    assetRegistryPath: require.resolve('react-native/asset-registry'),
     getTransformOptions: async () => ({
       transform: {
         experimentalImportSupport: false,
@@ -108,4 +101,7 @@ const config = {
   },
 };
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+module.exports = withHostPlatforms(
+  mergeConfig(defaultConfig, config),
+  { platforms: { windows: 'react-native-windows' } },
+);
