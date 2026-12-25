@@ -1,3 +1,5 @@
+const path = require('path');
+
 const config = require('@rnx-kit/jest-preset')('win32', {
   verbose: true,
   snapshotResolver: './jest-snapshot-resolver.js',
@@ -37,7 +39,17 @@ const config = require('@rnx-kit/jest-preset')('win32', {
   ],
 });
 
+const reactNativePath = path.dirname(
+  require.resolve('react-native/package.json'),
+);
+
 config.moduleNameMapper = {
+  // Jest does not use the Metro resolver. These are the same folders, in the same order.
+  '^@rn-agnostic/hostplatform/(.*)$': [
+    '<rootDir>/js/$1',
+    `${reactNativePath}/hostplatform/unavailable/$1`,
+  ],
+  '^@rn-agnostic/core/(.*)$': '<rootDir>/$1',
   '^react-native/react-private-interface$':
     '<rootDir>/src/react-private-interface.js',
   '^react-native/setup-env$': '<rootDir>/src/setup-env.js',
