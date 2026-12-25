@@ -15,6 +15,9 @@ const {
 } = require('@rnx-kit/metro-plugin-duplicates-checker');
 
 const reactNativePackage = require('react-native/package.json');
+const {
+  withHostPlatforms,
+} = require('react-native/scripts/host-platform/metro');
 
 function resolveReactNativeExport(moduleName) {
   const prefix = 'react-native/';
@@ -51,7 +54,7 @@ function makeMetroConfig(customConfig = {}) {
       platform,
     );
 
-  return mergeConfig(metroConfig, {
+  const mergedConfig = mergeConfig(metroConfig, {
     resolver: {
       enableGlobalPackages: true,
       blockList: MetroConfig.exclusionList([
@@ -75,6 +78,10 @@ function makeMetroConfig(customConfig = {}) {
         }),
       ]),
     },
+  });
+
+  return withHostPlatforms(mergedConfig, {
+    platforms: {windows: 'react-native-windows'},
   });
 }
 
