@@ -29,7 +29,6 @@ Libraries/Inspector/Inspector.js
 Libraries/Inspector/InspectorOverlay.js
 Libraries/Network/RCTNetworking.js
 Libraries/Pressability/Pressability.js
-Libraries/Pressability/HoverState.js
 Libraries/Renderer/shims/ReactNativeTypes.js
 Libraries/StyleSheet/PlatformColorValueTypes.js
 Libraries/Text/TextProps.js

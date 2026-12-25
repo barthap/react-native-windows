@@ -470,12 +470,6 @@
     },
     {
       "type": "derived",
-      "file": "src-win/Libraries/NativeComponent/ViewConfigIgnore.windows.js",
-      "baseFile": "packages/react-native/Libraries/NativeComponent/ViewConfigIgnore.js",
-      "baseHash": "0fa9ce7290a781ffa451fe337464dbdffe929aaf"
-    },
-    {
-      "type": "derived",
       "file": "src-win/Libraries/NativeModules/specs/NativeDialogManagerWindows.js",
       "baseFile": "packages/react-native/Libraries/NativeModules/specs/NativeDialogManagerAndroid.js",
       "baseHash": "84f66ca78aa4240cc09c4d4ffb5d8e1648bf1ff4"
@@ -489,13 +483,6 @@
     {
       "type": "platform",
       "file": "src-win/Libraries/platform-types.d.ts"
-    },
-    {
-      "type": "patch",
-      "file": "src-win/Libraries/Pressability/HoverState.js",
-      "baseFile": "packages/react-native/Libraries/Pressability/HoverState.js",
-      "baseHash": "fe706fbd03b6174d5413f832195eb0e32a65286f",
-      "issue": 6240
     },
     {
       "type": "patch",

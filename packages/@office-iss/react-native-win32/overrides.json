@@ -360,13 +360,6 @@
     },
     {
       "type": "patch",
-      "file": "src-win/Libraries/Pressability/HoverState.win32.js",
-      "baseFile": "packages/react-native/Libraries/Pressability/HoverState.js",
-      "baseHash": "fe706fbd03b6174d5413f832195eb0e32a65286f",
-      "issue": 6240
-    },
-    {
-      "type": "patch",
       "file": "src-win/Libraries/Pressability/Pressability.win32.js",
       "baseFile": "packages/react-native/Libraries/Pressability/Pressability.js",
       "baseHash": "763d3d45afa4c5c0385d1b7547f0b425459b4fe9",
